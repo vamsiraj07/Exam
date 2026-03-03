@@ -1,0 +1,30 @@
+.container{
+    border: 1px solid black;
+    width: 300px;
+    border-radius: 15px;
+    overflow: hidden;
+    
+
+}
+.cards{
+    display: flex;
+    gap: 10px;
+}
+.container img{
+    width: 100%;
+}
+.btn{
+    background-color: black;
+    width: 100px;
+    color: white;
+    align-content: center;
+
+}
+.kss{
+    text-align: justify;
+
+}
+.mss{
+    padding-left: 10px;
+}
+
